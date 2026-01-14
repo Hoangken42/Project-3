@@ -12,30 +12,28 @@ function About() {
 
       <div className="about-text-content">
         <h3 className="about-title">
-          <span>About Us</span>
+          <span>Giới thiệu về chúng tôi</span>
         </h3>
         <p className="about-description">
-          Welcome to Health Plus, your trusted partner for accessible and
-          personalized healthcare. Our expert doctors offer online consultations
-          and specialized services, prioritizing your well-being. Join us on
-          this journey towards a healthier you.
+          Chào mừng bạn đến với Health Plus, đối tác đáng tin cậy của bạn cho dịch vụ chăm sóc sức khỏe dễ tiếp cận và được cá nhân hóa. Các bác sĩ chuyên khoa của chúng tôi cung cấp dịch vụ tư vấn trực tuyến và các dịch vụ chuyên khoa, ưu tiên sức khỏe của bạn. Hãy đồng hành cùng chúng tôi trên
+          hành trình hướng tới một cuộc sống khỏe mạnh hơn.
         </p>
 
-        <h4 className="about-text-title">Your Solutions</h4>
+        <h4 className="about-text-title">Giải pháp của bạn</h4>
 
         <SolutionStep
-          title="Choose a Specialist"
-          description="Find your perfect specialist and book with ease at Health Plus. Expert doctors prioritize your health, offering tailored care."
+          title="Chọn các chuyên gia của chúng tôi"
+          description="Tìm chuyên gia phù hợp và đặt lịch hẹn dễ dàng tại Health Plus. Các bác sĩ chuyên khoa ưu tiên sức khỏe của bạn, cung cấp dịch vụ chăm sóc phù hợp."
         />
 
         <SolutionStep
-          title="Make a Schedule"
-          description="Choose the date and time that suits you best, and let our dedicated team of medical professionals ensure your well-being with personalized care."
+          title="Tạo lịch trình khám"
+          description="Hãy chọn ngày và giờ phù hợp nhất với bạn và để đội ngũ chuyên gia y tế tận tâm của chúng tôi đảm bảo sức khỏe của bạn bằng dịch vụ chăm sóc cá nhân."
         />
 
         <SolutionStep
-          title="Get Your Solutions"
-          description="Our experienced doctors and specialists are here to provide expert advice and personalized treatment plans, helping you achieve your best possible health."
+          title="Nhận giải pháp của bạn"
+          description="Các bác sĩ và chuyên gia giàu kinh nghiệm của chúng tôi luôn sẵn sàng cung cấp lời khuyên chuyên môn và kế hoạch điều trị cá nhân hóa, giúp bạn đạt được sức khỏe tốt nhất có thể."
         />
       </div>
     </div>

@@ -1,8 +1,8 @@
 import React, { useEffect, useState } from "react";
-import Doctor from "../Assets/doctor-picture.png";
+import Doctor from "../Assets/backgroundpicture.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faCalendarCheck, faAngleUp } from "@fortawesome/free-solid-svg-icons";
-import { useNavigate  } from "react-router-dom";
+import { useNavigate } from "react-router-dom";
 import "../Styles/Hero.css";
 
 function Hero() {
@@ -36,36 +36,34 @@ function Hero() {
     <div className="section-container">
       <div className="hero-section">
         <div className="text-section">
-          <p className="text-headline">❤️ Health comes first</p>
-          <h2 className="text-title">
-            Find your Doctor and make an Appointments
-          </h2>
+          <p className="text-headline">❤️ Sức khỏe là trên hết</p>
+          <h2 className="text-title">Tìm bác sĩ của bạn và đặt lịch hẹn</h2>
           <p className="text-descritpion">
-            Talk to online doctors and get medical advice, online prescriptions,
-            refills and medical notes within minutes. On-demand healthcare
-            services at your fingertips.
+            Trò chuyện với bác sĩ trực tuyến và nhận tư vấn y tế, đơn thuốc trực
+            tuyến, đơn thuốc bổ sung và ghi chú y tế chỉ trong vài phút. Dịch vụ
+            chăm sóc sức khỏe theo yêu cầu trong tầm tay bạn.
           </p>
           <button
             className="text-appointment-btn"
             type="button"
             onClick={handleBookAppointmentClick}
           >
-            <FontAwesomeIcon icon={faCalendarCheck} /> Book Appointment
+            <FontAwesomeIcon icon={faCalendarCheck} /> Đặt lịch khám ngay
           </button>
           <div className="text-stats">
             <div className="text-stats-container">
               <p>145k+</p>
-              <p>Receive Patients</p>
+              <p>bệnh nhân được tiếp nhận</p>
             </div>
 
             <div className="text-stats-container">
               <p>50+</p>
-              <p>Expert Doctors</p>
+              <p>bác sĩ chuyên gia</p>
             </div>
 
             <div className="text-stats-container">
               <p>10+</p>
-              <p>Years of Experience</p>
+              <p>năm kinh nghiệm trong ngành</p>
             </div>
           </div>
         </div>

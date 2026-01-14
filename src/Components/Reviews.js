@@ -34,10 +34,10 @@ function Reviews() {
     <div className="review-section" id="reviews">
       <div className="rw-text-content">
         <p className="rw-text-title">
-          More over <span className="rw-text-num">1500+ Customers</span>
+          Khoảng hơn <span className="rw-text-num">1500+ Khách hàng</span>
         </p>
 
-        <p className="rw-text-desc">Don't believe us, Check clients word</p>
+        <p className="rw-text-desc">Nếu chưa tin tưởng chúng tôi, hãy xem phản hồi từ khách hàng</p>
 
         <p className="rw-text-format">
           <span className="rw-text-quote1">''</span>

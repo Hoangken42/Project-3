@@ -1,0 +1,64 @@
+.chatbox-container {
+  position: fixed;
+  bottom: 90px;
+  right: 30px;
+  z-index: 9999;
+}
+
+.chatbox {
+  background: white;
+  border-radius: 15px;
+  width: 300px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.2);
+  overflow: hidden;
+  animation: popIn 0.3s ease;
+}
+
+.chatbox-header {
+  background: #4f46e5;
+  color: white;
+  padding: 10px;
+  font-weight: bold;
+  display: flex;
+  justify-content: space-between;
+}
+
+.chatbox-form {
+  display: flex;
+  flex-direction: column;
+  padding: 10px;
+}
+
+.chatbox-form input,
+.chatbox-form textarea {
+  margin: 5px 0;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 14px;
+}
+
+.chatbox-form button {
+  margin-top: 10px;
+  background: #4f46e5;
+  color: white;
+  border: none;
+  padding: 8px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.chatbox-form button:hover {
+  background: #4338ca;
+}
+
+.chatbox-success {
+  text-align: center;
+  padding: 20px;
+  color: green;
+}
+
+@keyframes popIn {
+  from { transform: scale(0.9); opacity: 0; }
+  to { transform: scale(1); opacity: 1; }
+}

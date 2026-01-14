@@ -13,9 +13,9 @@ function Footer() {
               Health <span className="ft-sign">+</span>
             </p>
             <p className="ft-description">
-              Talk to online doctors and get medical advice, online
-              prescriptions, refills and medical notes within minutes. On-demand
-              healthcare services at your fingertips.
+              Trò chuyện với bác sĩ trực tuyến và nhận tư vấn y tế, đơn thuốc
+              trực tuyến, đơn thuốc bổ sung và ghi chú y tế chỉ trong vài phút.
+              Dịch vụ chăm sóc sức khỏe theo yêu cầu trong tầm tay bạn.
             </p>
           </div>
 
@@ -23,49 +23,49 @@ function Footer() {
         </div>
 
         <div className="ft-list">
-          <p className="ft-list-title">Services</p>
+          <p className="ft-list-title">Dịch vụ</p>
           <ul className="ft-list-items">
             <li>
-              <a href="#services">Emergency Care</a>
+              <a href="#services">Chăm sóc khẩn cấp</a>
             </li>
             <li>
-              <a href="#services">Heart Disease</a>
+              <a href="#services">Tư vấn tim mạch</a>
             </li>
             <li>
-              <a href="#services">Dental Care</a>
+              <a href="#services">Chăm sóc nha khoa</a>
             </li>
             <li>
-              <a href="#services">Prescription</a>
+              <a href="#services">Kê đơn thuốc</a>
             </li>
             <li>
-              <a href="#services">Insights for doctors</a>
+              <a href="#services">Thông tin chi tiết dành cho bác sĩ</a>
             </li>
           </ul>
         </div>
 
         <div className="ft-list">
-          <p className="ft-list-title">Legal</p>
+          <p className="ft-list-title">Pháp lý</p>
           <ul className="ft-list-items">
             <li>
-              <Link to={"/legal"}>General Info</Link>
+              <Link to={"/legal"}>Thông tin chung</Link>
             </li>
             <li>
-              <Link to={"/legal"}>Privacy Policy</Link>
+              <Link to={"/legal"}>Chính sách riêng tư</Link>
             </li>
             <li>
-              <Link to={"/legal"}>Terms of Services</Link>
+              <Link to={"/legal"}>Điều khoản dịch vụ</Link>
             </li>
             <li>
-              <Link to={"/legal"}>Consultations</Link>
+              <Link to={"/legal"}>Tư vấn</Link>
             </li>
             <li>
-              <Link to={"/legal"}>How it Works</Link>
+              <Link to={"/legal"}>Health Plus hoạt động như thế nào</Link>
             </li>
           </ul>
         </div>
 
         <div className="ft-list" id="contact">
-          <p className="ft-list-title">Talk To Us</p>
+          <p className="ft-list-title">Nói chuyện với chúng tôi</p>
           <ul className="ft-list-items">
             <li>
               <a href="mailto:support@healthplus.com">support@healthplus.com</a>
@@ -86,7 +86,7 @@ function Footer() {
       </div>
 
       <div className="ft-copyright">
-        <p>© 2013-2023 Health+. All rights reserved.</p>
+        <p>© 2025 Health+. All rights reserved.</p>
 
         <ul className="ft-social-links">
           <li>

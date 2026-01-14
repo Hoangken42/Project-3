@@ -1,0 +1,110 @@
+/* ChatWidget.css */
+.chat-widget-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  width: 320px;
+  height: 450px;
+  background-color: #fff;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.2);
+  border-radius: 12px;
+  display: flex;
+  flex-direction: column;
+  z-index: 9999;
+  overflow: hidden;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  animation: slideIn 0.3s ease-out;
+}
+
+@keyframes slideIn {
+  from { transform: translateY(20px); opacity: 0; }
+  to { transform: translateY(0); opacity: 1; }
+}
+
+.chat-header {
+  background: linear-gradient(90deg, #007bff, #0056b3);
+  color: #fff;
+  padding: 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: bold;
+}
+
+.close-btn {
+  background: none;
+  border: none;
+  color: #fff;
+  cursor: pointer;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+.chat-body {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background-color: #f9f9f9;
+}
+
+/* Tin nhắn của khách (màu xanh, bên phải) */
+.message-guest {
+  align-self: flex-end;
+  background-color: #007bff;
+  color: #fff;
+  padding: 10px 15px;
+  border-radius: 18px 18px 0 18px;
+  max-width: 80%;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+/* Tin nhắn của hệ thống/người khác (màu xám, bên trái) */
+.message-other {
+  align-self: flex-start;
+  background-color: #e4e6eb;
+  color: #050505;
+  padding: 10px 15px;
+  border-radius: 18px 18px 18px 0;
+  max-width: 80%;
+  font-size: 14px;
+  word-wrap: break-word;
+}
+
+.chat-footer {
+  padding: 15px;
+  background-color: #fff;
+  border-top: 1px solid #eee;
+  display: flex;
+  align-items: center;
+}
+
+.chat-input {
+  flex: 1;
+  padding: 10px 15px;
+  border-radius: 20px;
+  border: 1px solid #ddd;
+  outline: none;
+  background-color: #f0f2f5;
+}
+
+.chat-input:focus {
+  border-color: #007bff;
+}
+
+.send-btn {
+  margin-left: 10px;
+  background: none;
+  border: none;
+  color: #007bff;
+  font-size: 24px;
+  cursor: pointer;
+  transition: transform 0.2s;
+}
+
+.send-btn:hover {
+  transform: scale(1.1);
+}

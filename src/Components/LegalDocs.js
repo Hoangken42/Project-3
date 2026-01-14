@@ -16,53 +16,56 @@ function LegalDocs() {
       </h1>
 
       <div className="legal-text-content">
-        <p className="legal-title">General Info</p>
+        <p className="legal-title">Thông tin chung</p>
         <p className="legal-description">
-          Welcome to Health Plus, your trusted online healthcare platform. Our
-          mission is to provide accessible and personalized healthcare services
-          to individuals seeking expert medical advice and treatment. By using
-          our platform, you agree to the terms outlined in our Privacy Policy
-          and Terms of Service.
+          Chào mừng bạn đến với Health Plus, nền tảng chăm sóc sức khỏe trực
+          tuyến đáng tin cậy của bạn. Sứ mệnh của chúng tôi là cung cấp các dịch
+          vụ chăm sóc sức khỏe dễ tiếp cận và được cá nhân hóa cho những cá nhân
+          đang tìm kiếm lời khuyên và điều trị y tế chuyên môn. Bằng cách sử
+          dụng nền tảng của chúng tôi, bạn đồng ý với các điều khoản được nêu
+          trong Chính sách Quyền riêng tư và Điều khoản Dịch vụ của chúng tôi.
         </p>
 
-        <p className="legal-title">Privacy Policy</p>
+        <p className="legal-title">Chính sách riêng tư</p>
         <p className="legal-description">
-          Your privacy is paramount to us. Our Privacy Policy outlines how we
-          collect, use, and protect your personal and medical information. We
-          ensure secure data handling, and you can trust that your information
-          is treated with the utmost confidentiality.
+          Quyền riêng tư của bạn là tối quan trọng đối với chúng tôi. Chính sách
+          Quyền riêng tư của chúng tôi nêu rõ cách chúng tôi thu thập, sử dụng
+          và bảo vệ thông tin cá nhân và y tế của bạn. Chúng tôi đảm bảo xử lý
+          dữ liệu an toàn và bạn có thể tin tưởng rằng thông tin của bạn được
+          bảo mật tối đa.
         </p>
 
-        <p className="legal-title">Terms of Service</p>
+        <p className="legal-title">Điều khoản dịch vụ</p>
         <p className="legal-description">
-          When using Health Plus, you agree to our Terms of Service. This
-          includes guidelines for using our platform, interacting with doctors,
-          and the responsibilities of both parties. It's essential to understand
-          these terms to ensure a smooth experience for all users.
+          Khi sử dụng Health Plus, bạn đồng ý với Điều khoản Dịch vụ của chúng
+          tôi. Điều này bao gồm các hướng dẫn sử dụng nền tảng của chúng tôi,
+          tương tác với bác sĩ và trách nhiệm của cả hai bên. Việc hiểu rõ các
+          điều khoản này là rất quan trọng để đảm bảo trải nghiệm mượt mà cho
+          tất cả người dùng.
         </p>
 
-        <p className="legal-title">Consultations</p>
+        <p className="legal-title">Tư vấn</p>
         <p className="legal-description">
-          Our platform connects you with expert doctors who provide online
-          consultations. These consultations are not a replacement for in-person
-          medical visits but serve as a convenient option for medical advice,
-          prescriptions, and guidance. It's crucial to provide accurate and
-          complete information to receive the best possible care.
+          Nền tảng của chúng tôi kết nối bạn với các bác sĩ chuyên khoa cung cấp
+          dịch vụ tư vấn trực tuyến. Những buổi tư vấn này không thay thế cho
+          việc khám bệnh trực tiếp, mà là một lựa chọn thuận tiện để được tư vấn
+          y tế, kê đơn và hướng dẫn. Việc cung cấp thông tin chính xác và đầy đủ
+          là rất quan trọng để nhận được sự chăm sóc tốt nhất.
         </p>
 
-        <p className="legal-title">How it Works</p>
+        <p className="legal-title">Heal Plus hoạt động như thế nào</p>
         <p className="legal-description">
-          Health Plus is designed to simplify healthcare access. You can choose
-          a specialist, schedule an appointment, and engage in a virtual
-          consultation. Our specialists offer personalized advice and treatment
-          plans tailored to your needs. Please remember that emergencies require
-          immediate medical attention and should be directed to your local
-          medical facility.
+          Health Plus được thiết kế để đơn giản hóa việc tiếp cận dịch vụ chăm
+          sóc sức khỏe. Bạn có thể chọn một chuyên gia, đặt lịch hẹn và tham gia
+          tư vấn trực tuyến. Các chuyên gia của chúng tôi cung cấp lời khuyên cá
+          nhân hóa và kế hoạch điều trị được thiết kế riêng theo nhu cầu của
+          bạn. Xin lưu ý rằng các trường hợp khẩn cấp cần được chăm sóc y tế
+          ngay lập tức và nên được chuyển đến cơ sở y tế tại địa phương.
         </p>
       </div>
 
       <div className="legal-footer">
-        <p>© 2013-2023 Health+. All rights reserved.</p>
+        <p>© 2025 Health+. All rights reserved.</p>
       </div>
     </div>
   );

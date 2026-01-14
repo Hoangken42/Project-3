@@ -7,6 +7,8 @@ import BookAppointment from "../Components/BookAppointment";
 import Reviews from "../Components/Reviews";
 import Doctors from "../Components/Doctors";
 import Footer from "../Components/Footer";
+import '../Styles/Home.css';
+
 
 function Home() {
   return (

@@ -1,9 +1,9 @@
 import React from "react";
 import DoctorCard from "./DoctorCard";
-import profile1 from "../Assets/profile-1.png";
-import profile2 from "../Assets/profile-2.png";
-import profile3 from "../Assets/profile-3.png";
-import profile4 from "../Assets/profile-4.png";
+import profile1 from "../Assets/profile1.png";
+import profile2 from "../Assets/profile2.png";
+import profile3 from "../Assets/profile3.png";
+import profile4 from "../Assets/profile4.png";
 import "../Styles/Doctors.css";
 
 function Doctors() {
@@ -11,43 +11,40 @@ function Doctors() {
     <div className="doctor-section" id="doctors">
       <div className="dt-title-content">
         <h3 className="dt-title">
-          <span>Meet Our Doctors</span>
+          <span>Gặp gỡ các bác sĩ của chúng tôi</span>
         </h3>
 
         <p className="dt-description">
-          Meet our exceptional team of specialist doctors, dedicated to
-          providing top-notch healthcare services at Health Plus. Trust in their
-          knowledge and experience to lead you towards a healthier and happier
-          life.
+          Gặp gỡ đội ngũ bác sĩ chuyên khoa xuất sắc của chúng tôi, tận tâm cung cấp các dịch vụ chăm sóc sức khỏe hàng đầu tại Health Plus. Hãy tin tưởng vào kiến ​​thức và kinh nghiệm của họ để dẫn dắt bạn đến một cuộc sống khỏe mạnh và hạnh phúc hơn.
         </p>
       </div>
 
       <div className="dt-cards-content">
         <DoctorCard
           img={profile1}
-          name="Dr. Kathryn Murphy"
-          title="General Surgeons"
+          name="Dr. Trần Ngọc Lương"
+          title="Phẫu thuật tổng quát"
           stars="4.9"
           reviews="1800"
         />
         <DoctorCard
           img={profile2}
-          name="Dr. Jacob Jones"
-          title="Hematologists"
+          name="Dr. Nguyễn Thị Thùy Dương"
+          title="Huyết học"
           stars="4.8"
           reviews="700"
         />
         <DoctorCard
           img={profile3}
-          name="Dr. Jenny Wilson"
-          title="Endocrinologists"
+          name="Dr. Vũ Thị Thanh Huyền"
+          title="Nội tiết học"
           stars="4.7"
           reviews="450"
         />
         <DoctorCard
           img={profile4}
-          name="Dr. Albert Flores"
-          title="Hematologists"
+          name="Dr. Phạm Dương Châu"
+          title="Răng hàm mặt"
           stars="4.8"
           reviews="500"
         />
